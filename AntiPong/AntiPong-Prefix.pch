@@ -1,0 +1,25 @@
+//
+// Prefix header for all source files of the 'AntiPong' target in the 'AntiPong' project
+//
+
+#import <Availability.h>
+
+
+#ifndef __IPHONE_5_0
+#warning "This project uses features only available in iOS SDK 5.0 and later."
+#endif
+
+#ifdef __OBJC__
+    #import <UIKit/UIKit.h>
+    #import <Foundation/Foundation.h>
+#endif
+
+#define USER_DEFAULTS_INITIALIZED @"Antipong.Defaults.Init.Favorites"
+#define OPTIONS_SOUND @"Antipong.Options.Sound.Favorites"
+#define OPTIONS_MUSIC @"Antipong.Options.Music.Favorites"
+#define OPTIONS_BALLPARTICE @"Antipong.Options.Particle.Favorites"
+
+#define SOUND_PADDLE_HIT @"paddleHit.wav"
+#define SOUND_INGAME_MUSIC @"SEVEN7HWAVE - CYBERIA - 05 0100000101001001.mp3"
+#define SOUND_GUI_CLICK @"select 18-59-38-352.mp3"
+#define SOUND_IINGAME_BALLCANON @"ballcannon.mp3"

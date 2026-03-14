@@ -1,0 +1,911 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1222495F16AADDAE0097DBFD /* GameView.m in Sources */ = {isa = PBXBuildFile; fileRef = 1222495E16AADDAE0097DBFD /* GameView.m */; };
+		1222498516AC369E0097DBFD /* ParticleEmitter.m in Sources */ = {isa = PBXBuildFile; fileRef = 1222498416AC369E0097DBFD /* ParticleEmitter.m */; };
+		122CD03F169F01C9009B8DB6 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 122CD03E169F01C9009B8DB6 /* UIKit.framework */; };
+		122CD049169F01C9009B8DB6 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 122CD047169F01C9009B8DB6 /* InfoPlist.strings */; };
+		122CD04B169F01C9009B8DB6 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 122CD04A169F01C9009B8DB6 /* main.m */; };
+		122CD04F169F01C9009B8DB6 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 122CD04E169F01C9009B8DB6 /* AppDelegate.m */; };
+		122CD058169F01C9009B8DB6 /* MainStoryboard.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 122CD056169F01C9009B8DB6 /* MainStoryboard.storyboard */; };
+		1242E13D169F072000F8D7D1 /* Model.m in Sources */ = {isa = PBXBuildFile; fileRef = 1242E13C169F072000F8D7D1 /* Model.m */; };
+		1242E141169F075500F8D7D1 /* PhysicalObject.m in Sources */ = {isa = PBXBuildFile; fileRef = 1242E140169F075500F8D7D1 /* PhysicalObject.m */; };
+		1242E144169F07A000F8D7D1 /* Spawnables.m in Sources */ = {isa = PBXBuildFile; fileRef = 1242E143169F07A000F8D7D1 /* Spawnables.m */; };
+		1242E14A169F080900F8D7D1 /* GravityField.m in Sources */ = {isa = PBXBuildFile; fileRef = 1242E149169F080900F8D7D1 /* GravityField.m */; };
+		1242E14D169F081C00F8D7D1 /* Portal.m in Sources */ = {isa = PBXBuildFile; fileRef = 1242E14C169F081C00F8D7D1 /* Portal.m */; };
+		1242E150169F083E00F8D7D1 /* Obstacle.m in Sources */ = {isa = PBXBuildFile; fileRef = 1242E14F169F083E00F8D7D1 /* Obstacle.m */; };
+		1242E153169F087C00F8D7D1 /* Ball.m in Sources */ = {isa = PBXBuildFile; fileRef = 1242E152169F087C00F8D7D1 /* Ball.m */; };
+		1242E156169F088700F8D7D1 /* Paddle.m in Sources */ = {isa = PBXBuildFile; fileRef = 1242E155169F088700F8D7D1 /* Paddle.m */; };
+		12431B411826B51500D6C815 /* paddleHit.caf in Resources */ = {isa = PBXBuildFile; fileRef = 12431B321826A18E00D6C815 /* paddleHit.caf */; };
+		12431B431826B51500D6C815 /* menuSelect.caf in Resources */ = {isa = PBXBuildFile; fileRef = 12582917182692FA009CD3BB /* menuSelect.caf */; };
+		12431B441826B51500D6C815 /* menuBackground.caf in Resources */ = {isa = PBXBuildFile; fileRef = 12582918182692FA009CD3BB /* menuBackground.caf */; };
+		12431B4A1826B6E700D6C815 /* ballCannonSound.caf in Resources */ = {isa = PBXBuildFile; fileRef = 12431B491826B6E700D6C815 /* ballCannonSound.caf */; };
+		1258290F18269185009CD3BB /* OpenAL.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1258290E18269185009CD3BB /* OpenAL.framework */; };
+		12582912182691C6009CD3BB /* OpenALHelper.m in Sources */ = {isa = PBXBuildFile; fileRef = 12582911182691C6009CD3BB /* OpenALHelper.m */; };
+		1258291A18269374009CD3BB /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1258291918269374009CD3BB /* AudioToolbox.framework */; };
+		126D2FCA17F706FE00E16DEA /* spark.png in Resources */ = {isa = PBXBuildFile; fileRef = 126D2FC817F706FE00E16DEA /* spark.png */; };
+		12B26FA816ADED4900E10E96 /* particle.png in Resources */ = {isa = PBXBuildFile; fileRef = 12B26FA716ADED4900E10E96 /* particle.png */; };
+		12B5785616B2F2700065360B /* star_particle.png in Resources */ = {isa = PBXBuildFile; fileRef = 12B5785516B2F2700065360B /* star_particle.png */; };
+		2F5B832B16A86CD6001BD26E /* MenuViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 2F5B832A16A86CD6001BD26E /* MenuViewController.m */; };
+		2F5F4ABB16B2B55F00A4B14B /* GameEndViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 2F5F4ABA16B2B55F00A4B14B /* GameEndViewController.m */; };
+		2F84709716B5D00200790BA5 /* LevelMenuViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 2F84709616B5D00200790BA5 /* LevelMenuViewController.m */; };
+		2FCB532D16B07BCC0038F747 /* Constants.m in Sources */ = {isa = PBXBuildFile; fileRef = 2FCB532C16B07BCC0038F747 /* Constants.m */; };
+		9C8E4D2C1876074E00D2FAE3 /* pixel.png in Resources */ = {isa = PBXBuildFile; fileRef = 9C8E4D2B1876074E00D2FAE3 /* pixel.png */; };
+		AA1C6745169F7B1F00AB3D75 /* GameFieldViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = AA1C6744169F7B1F00AB3D75 /* GameFieldViewController.m */; };
+		AA22961319B658A000DA8F5F /* portalSprite.png in Resources */ = {isa = PBXBuildFile; fileRef = AA22961219B658A000DA8F5F /* portalSprite.png */; };
+		AA8838B21977FEA300B9EEB9 /* LevelPathView.m in Sources */ = {isa = PBXBuildFile; fileRef = AA8838B11977FEA300B9EEB9 /* LevelPathView.m */; };
+		AA898D4719B7A0F800DD22FB /* logo.png in Resources */ = {isa = PBXBuildFile; fileRef = AA898D4619B7A0F800DD22FB /* logo.png */; };
+		AA89CDBE19A7C7A70099F627 /* colBiggerBall.png in Resources */ = {isa = PBXBuildFile; fileRef = AA89CDBC19A7C7A70099F627 /* colBiggerBall.png */; };
+		AA89CDBF19A7C7A70099F627 /* colSmallerBall.png in Resources */ = {isa = PBXBuildFile; fileRef = AA89CDBD19A7C7A70099F627 /* colSmallerBall.png */; };
+		AA89D5E117E4C2A30031AD80 /* GameLogic.m in Sources */ = {isa = PBXBuildFile; fileRef = AA89D5E017E4C2A30031AD80 /* GameLogic.m */; };
+		AA89DA0F17F9BD0100F71D44 /* collectableStar.png in Resources */ = {isa = PBXBuildFile; fileRef = AA89DA0E17F9BD0100F71D44 /* collectableStar.png */; };
+		AA8A1FA9199684FD00A5043D /* obstacles.png in Resources */ = {isa = PBXBuildFile; fileRef = AA8A1FA8199684FD00A5043D /* obstacles.png */; };
+		AA8D081717E93B8C007D072D /* FallingStar.m in Sources */ = {isa = PBXBuildFile; fileRef = AA8D081617E93B8C007D072D /* FallingStar.m */; };
+		AA8D233819A0EC440088F083 /* colPortalPainter2.png in Resources */ = {isa = PBXBuildFile; fileRef = AA8D233719A0EC440088F083 /* colPortalPainter2.png */; };
+		AA8D233B19A0F9F10088F083 /* colBiggerPaddle.png in Resources */ = {isa = PBXBuildFile; fileRef = AA8D233919A0F9F10088F083 /* colBiggerPaddle.png */; };
+		AA8D233C19A0F9F10088F083 /* colSmallerPaddle.png in Resources */ = {isa = PBXBuildFile; fileRef = AA8D233A19A0F9F10088F083 /* colSmallerPaddle.png */; };
+		AA8D233E19A0FC240088F083 /* colRing.png in Resources */ = {isa = PBXBuildFile; fileRef = AA8D233D19A0FC230088F083 /* colRing.png */; };
+		AA8D234119A10E340088F083 /* Default@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = AA8D233F19A10E340088F083 /* Default@2x.png */; };
+		AA8D234619A1138C0088F083 /* menu_start.png in Resources */ = {isa = PBXBuildFile; fileRef = AA8D234519A1138C0088F083 /* menu_start.png */; };
+		AA8D234A19A14D210088F083 /* particleBall.png in Resources */ = {isa = PBXBuildFile; fileRef = AA8D234919A14D210088F083 /* particleBall.png */; };
+		AA8D234C19A286A70088F083 /* ballCanon2.png in Resources */ = {isa = PBXBuildFile; fileRef = AA8D234B19A286A70088F083 /* ballCanon2.png */; };
+		AA8D234E19A287BF0088F083 /* pencilTexture.jpg in Resources */ = {isa = PBXBuildFile; fileRef = AA8D234D19A287BF0088F083 /* pencilTexture.jpg */; };
+		AA8DB69B181031C5005562B7 /* Levels.m in Sources */ = {isa = PBXBuildFile; fileRef = AA8DB69A181031C5005562B7 /* Levels.m */; };
+		AA8F554518D6045B0022ABB0 /* ModelSizes.m in Sources */ = {isa = PBXBuildFile; fileRef = AA8F554418D6045B0022ABB0 /* ModelSizes.m */; };
+		AA90B1AF19C2520900793AF7 /* level_star_deactivated.png in Resources */ = {isa = PBXBuildFile; fileRef = AA90B1AE19C2520900793AF7 /* level_star_deactivated.png */; };
+		AA90F28A18D25E1E00444F06 /* level_star.png in Resources */ = {isa = PBXBuildFile; fileRef = AA90F28918D25E1E00444F06 /* level_star.png */; };
+		AA910A3F19C3962A0021B349 /* combo.png in Resources */ = {isa = PBXBuildFile; fileRef = AA910A3E19C3962A0021B349 /* combo.png */; };
+		AA916786195FA6A60043BE51 /* star_spritemap.png in Resources */ = {isa = PBXBuildFile; fileRef = AA916785195FA6A60043BE51 /* star_spritemap.png */; };
+		AA9189201802EE6300575DDC /* SpriteEntity.m in Sources */ = {isa = PBXBuildFile; fileRef = AA91891F1802EE6300575DDC /* SpriteEntity.m */; };
+		AA91E7CF180C3AD3001A16F6 /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1222495B16AADCE20097DBFD /* QuartzCore.framework */; };
+		AA91E7D0180C3B5C001A16F6 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 122CD042169F01C9009B8DB6 /* CoreGraphics.framework */; };
+		AA91ED1819CB53D400C20120 /* colStarInside.png in Resources */ = {isa = PBXBuildFile; fileRef = AA91ED1619CB53D400C20120 /* colStarInside.png */; };
+		AA91ED1919CB53D400C20120 /* colStarOutside.png in Resources */ = {isa = PBXBuildFile; fileRef = AA91ED1719CB53D400C20120 /* colStarOutside.png */; };
+		AA9233B419A68EA300C004D3 /* blackHoleSprites.png in Resources */ = {isa = PBXBuildFile; fileRef = AA9233B319A68EA300C004D3 /* blackHoleSprites.png */; };
+		AA924BB919B3EC1A00A18CE5 /* main_menu.png in Resources */ = {isa = PBXBuildFile; fileRef = AA924BB819B3EC1A00A18CE5 /* main_menu.png */; };
+		AA924BBC19B4034600A18CE5 /* StaticDrawView.m in Sources */ = {isa = PBXBuildFile; fileRef = AA924BBB19B4034600A18CE5 /* StaticDrawView.m */; };
+		AA92E6C919C28B0F00BAFD04 /* Default-568h@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = AA92E6C819C28B0F00BAFD04 /* Default-568h@2x.png */; };
+		AA92E6CD19C28F6A00BAFD04 /* Default.png in Resources */ = {isa = PBXBuildFile; fileRef = AA92E6CC19C28F6A00BAFD04 /* Default.png */; };
+		AA93631C17DF5C6A006CE5A2 /* Blackhole.m in Sources */ = {isa = PBXBuildFile; fileRef = AA93631B17DF5C6A006CE5A2 /* Blackhole.m */; };
+		AA937CED1954FEF200767C65 /* icon58.png in Resources */ = {isa = PBXBuildFile; fileRef = AA937CE81954FEF200767C65 /* icon58.png */; };
+		AA937CEE1954FEF200767C65 /* icon80.png in Resources */ = {isa = PBXBuildFile; fileRef = AA937CE91954FEF200767C65 /* icon80.png */; };
+		AA937CEF1954FEF200767C65 /* icon120.png in Resources */ = {isa = PBXBuildFile; fileRef = AA937CEA1954FEF200767C65 /* icon120.png */; };
+		AA93897B19ACF53000B959BE /* GameOfLife.m in Sources */ = {isa = PBXBuildFile; fileRef = AA93897A19ACF53000B959BE /* GameOfLife.m */; };
+		AA93898219AD46F800B959BE /* DynamicDrawView.m in Sources */ = {isa = PBXBuildFile; fileRef = AA93898119AD46F800B959BE /* DynamicDrawView.m */; };
+		AA95CA3819A372660020EDBC /* pencilTexture.png in Resources */ = {isa = PBXBuildFile; fileRef = AA95CA3719A372660020EDBC /* pencilTexture.png */; };
+		AA95E93F17E8792F00FF7300 /* sparkle.png in Resources */ = {isa = PBXBuildFile; fileRef = AA95E93E17E8792F00FF7300 /* sparkle.png */; };
+		AA9AA2241996545D00249746 /* levelSimple.png in Resources */ = {isa = PBXBuildFile; fileRef = AA9AA2231996545D00249746 /* levelSimple.png */; };
+		AA9AA2291996546B00249746 /* colMultiball.png in Resources */ = {isa = PBXBuildFile; fileRef = AA9AA2261996546B00249746 /* colMultiball.png */; };
+		AADADF5916A46B850002F822 /* Cannon.m in Sources */ = {isa = PBXBuildFile; fileRef = AADADF5816A46B850002F822 /* Cannon.m */; };
+		AADADF5E16A46F1C0002F822 /* Collectable.m in Sources */ = {isa = PBXBuildFile; fileRef = AADADF5D16A46F1C0002F822 /* Collectable.m */; };
+		AAE0C60316AAC70D00F72A3F /* icon_star.png in Resources */ = {isa = PBXBuildFile; fileRef = AAE0C60216AAC70D00F72A3F /* icon_star.png */; };
+		AAE481AE17F5C9C6001197E2 /* particle_star.png in Resources */ = {isa = PBXBuildFile; fileRef = AAE481AD17F5C9C6001197E2 /* particle_star.png */; };
+		AAE5220C17F65B120063553B /* TutorialViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = AAE5220B17F65B120063553B /* TutorialViewController.m */; };
+		AAE5220E17F6646D0063553B /* tutorial-level-1.jpg in Resources */ = {isa = PBXBuildFile; fileRef = AAE5220D17F6646D0063553B /* tutorial-level-1.jpg */; };
+		AAECA5FD17F4F5C80041507E /* AIControllerViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = AAECA5FC17F4F5C80041507E /* AIControllerViewController.m */; };
+		AAEFD3AD19966B2900485D0C /* ball.png in Resources */ = {isa = PBXBuildFile; fileRef = AAEFD3AB19966B2900485D0C /* ball.png */; };
+		AAEFD3AE19966B2900485D0C /* blackhole.png in Resources */ = {isa = PBXBuildFile; fileRef = AAEFD3AC19966B2900485D0C /* blackhole.png */; };
+		AAEFD3B619966BED00485D0C /* colLife.png in Resources */ = {isa = PBXBuildFile; fileRef = AAEFD3B219966BED00485D0C /* colLife.png */; };
+		F713178116AD75190091A2FA /* OptionsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = F713178016AD75180091A2FA /* OptionsViewController.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		1222495B16AADCE20097DBFD /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = System/Library/Frameworks/QuartzCore.framework; sourceTree = SDKROOT; };
+		1222495D16AADDAE0097DBFD /* GameView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GameView.h; sourceTree = "<group>"; };
+		1222495E16AADDAE0097DBFD /* GameView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GameView.m; sourceTree = "<group>"; };
+		1222498316AC369E0097DBFD /* ParticleEmitter.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ParticleEmitter.h; sourceTree = "<group>"; };
+		1222498416AC369E0097DBFD /* ParticleEmitter.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ParticleEmitter.m; sourceTree = "<group>"; };
+		122CD03A169F01C9009B8DB6 /* Ontropy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Ontropy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		122CD03E169F01C9009B8DB6 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		122CD042169F01C9009B8DB6 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		122CD046169F01C9009B8DB6 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		122CD048169F01C9009B8DB6 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		122CD04A169F01C9009B8DB6 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		122CD04C169F01C9009B8DB6 /* AntiPong-Prefix.pch */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "AntiPong-Prefix.pch"; sourceTree = "<group>"; };
+		122CD04D169F01C9009B8DB6 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		122CD04E169F01C9009B8DB6 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		122CD057169F01C9009B8DB6 /* en */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = en; path = en.lproj/MainStoryboard.storyboard; sourceTree = "<group>"; };
+		1242E13B169F072000F8D7D1 /* Model.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Model.h; sourceTree = "<group>"; };
+		1242E13C169F072000F8D7D1 /* Model.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Model.m; sourceTree = "<group>"; };
+		1242E13F169F075500F8D7D1 /* PhysicalObject.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = PhysicalObject.h; path = ../PhysicalObject.h; sourceTree = "<group>"; };
+		1242E140169F075500F8D7D1 /* PhysicalObject.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = PhysicalObject.m; path = ../PhysicalObject.m; sourceTree = "<group>"; };
+		1242E142169F07A000F8D7D1 /* Spawnables.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Spawnables.h; sourceTree = "<group>"; };
+		1242E143169F07A000F8D7D1 /* Spawnables.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Spawnables.m; sourceTree = "<group>"; };
+		1242E148169F080900F8D7D1 /* GravityField.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GravityField.h; sourceTree = "<group>"; };
+		1242E149169F080900F8D7D1 /* GravityField.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GravityField.m; sourceTree = "<group>"; };
+		1242E14B169F081C00F8D7D1 /* Portal.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Portal.h; sourceTree = "<group>"; };
+		1242E14C169F081C00F8D7D1 /* Portal.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Portal.m; sourceTree = "<group>"; };
+		1242E14E169F083E00F8D7D1 /* Obstacle.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Obstacle.h; sourceTree = "<group>"; };
+		1242E14F169F083E00F8D7D1 /* Obstacle.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Obstacle.m; sourceTree = "<group>"; };
+		1242E151169F087C00F8D7D1 /* Ball.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Ball.h; sourceTree = "<group>"; };
+		1242E152169F087C00F8D7D1 /* Ball.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Ball.m; sourceTree = "<group>"; };
+		1242E154169F088700F8D7D1 /* Paddle.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Paddle.h; sourceTree = "<group>"; };
+		1242E155169F088700F8D7D1 /* Paddle.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Paddle.m; sourceTree = "<group>"; };
+		12431B321826A18E00D6C815 /* paddleHit.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = paddleHit.caf; sourceTree = "<group>"; };
+		12431B491826B6E700D6C815 /* ballCannonSound.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = ballCannonSound.caf; sourceTree = "<group>"; };
+		1258290E18269185009CD3BB /* OpenAL.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = OpenAL.framework; path = System/Library/Frameworks/OpenAL.framework; sourceTree = SDKROOT; };
+		12582910182691C6009CD3BB /* OpenALHelper.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OpenALHelper.h; sourceTree = "<group>"; };
+		12582911182691C6009CD3BB /* OpenALHelper.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OpenALHelper.m; sourceTree = "<group>"; };
+		12582917182692FA009CD3BB /* menuSelect.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = menuSelect.caf; sourceTree = "<group>"; };
+		12582918182692FA009CD3BB /* menuBackground.caf */ = {isa = PBXFileReference; lastKnownFileType = file; path = menuBackground.caf; sourceTree = "<group>"; };
+		1258291918269374009CD3BB /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT; };
+		126D2FC817F706FE00E16DEA /* spark.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = spark.png; sourceTree = "<group>"; };
+		12B26FA716ADED4900E10E96 /* particle.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = particle.png; sourceTree = "<group>"; };
+		12B5785516B2F2700065360B /* star_particle.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = star_particle.png; sourceTree = "<group>"; };
+		2F5B832916A86CD6001BD26E /* MenuViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MenuViewController.h; sourceTree = "<group>"; };
+		2F5B832A16A86CD6001BD26E /* MenuViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MenuViewController.m; sourceTree = "<group>"; };
+		2F5F4AB916B2B55F00A4B14B /* GameEndViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GameEndViewController.h; sourceTree = "<group>"; };
+		2F5F4ABA16B2B55F00A4B14B /* GameEndViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GameEndViewController.m; sourceTree = "<group>"; };
+		2F84709516B5D00100790BA5 /* LevelMenuViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LevelMenuViewController.h; sourceTree = "<group>"; };
+		2F84709616B5D00200790BA5 /* LevelMenuViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LevelMenuViewController.m; sourceTree = "<group>"; };
+		2FCB532B16B07BCC0038F747 /* Constants.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Constants.h; sourceTree = "<group>"; };
+		2FCB532C16B07BCC0038F747 /* Constants.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Constants.m; sourceTree = "<group>"; };
+		9C8E4D2B1876074E00D2FAE3 /* pixel.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pixel.png; sourceTree = "<group>"; };
+		AA1C6743169F7B1F00AB3D75 /* GameFieldViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GameFieldViewController.h; sourceTree = "<group>"; };
+		AA1C6744169F7B1F00AB3D75 /* GameFieldViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GameFieldViewController.m; sourceTree = "<group>"; };
+		AA22961219B658A000DA8F5F /* portalSprite.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = portalSprite.png; sourceTree = "<group>"; };
+		AA8838B01977FEA300B9EEB9 /* LevelPathView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = LevelPathView.h; sourceTree = "<group>"; };
+		AA8838B11977FEA300B9EEB9 /* LevelPathView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = LevelPathView.m; sourceTree = "<group>"; };
+		AA898D4619B7A0F800DD22FB /* logo.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = logo.png; sourceTree = "<group>"; };
+		AA89CDBC19A7C7A70099F627 /* colBiggerBall.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = colBiggerBall.png; sourceTree = "<group>"; };
+		AA89CDBD19A7C7A70099F627 /* colSmallerBall.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = colSmallerBall.png; sourceTree = "<group>"; };
+		AA89D5DF17E4C2A30031AD80 /* GameLogic.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GameLogic.h; sourceTree = "<group>"; };
+		AA89D5E017E4C2A30031AD80 /* GameLogic.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GameLogic.m; sourceTree = "<group>"; };
+		AA89DA0E17F9BD0100F71D44 /* collectableStar.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = collectableStar.png; sourceTree = "<group>"; };
+		AA8A1FA8199684FD00A5043D /* obstacles.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = obstacles.png; sourceTree = "<group>"; };
+		AA8D081517E93B8C007D072D /* FallingStar.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = FallingStar.h; sourceTree = "<group>"; };
+		AA8D081617E93B8C007D072D /* FallingStar.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = FallingStar.m; sourceTree = "<group>"; };
+		AA8D233719A0EC440088F083 /* colPortalPainter2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = colPortalPainter2.png; sourceTree = "<group>"; };
+		AA8D233919A0F9F10088F083 /* colBiggerPaddle.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = colBiggerPaddle.png; sourceTree = "<group>"; };
+		AA8D233A19A0F9F10088F083 /* colSmallerPaddle.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = colSmallerPaddle.png; sourceTree = "<group>"; };
+		AA8D233D19A0FC230088F083 /* colRing.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = colRing.png; sourceTree = "<group>"; };
+		AA8D233F19A10E340088F083 /* Default@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default@2x.png"; sourceTree = "<group>"; };
+		AA8D234519A1138C0088F083 /* menu_start.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = menu_start.png; sourceTree = "<group>"; };
+		AA8D234919A14D210088F083 /* particleBall.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = particleBall.png; path = AntiPong/particleBall.png; sourceTree = SOURCE_ROOT; };
+		AA8D234B19A286A70088F083 /* ballCanon2.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ballCanon2.png; sourceTree = "<group>"; };
+		AA8D234D19A287BF0088F083 /* pencilTexture.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = pencilTexture.jpg; sourceTree = "<group>"; };
+		AA8DB699181031C5005562B7 /* Levels.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Levels.h; sourceTree = "<group>"; };
+		AA8DB69A181031C5005562B7 /* Levels.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Levels.m; sourceTree = "<group>"; };
+		AA8F554318D6045B0022ABB0 /* ModelSizes.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = ModelSizes.h; sourceTree = "<group>"; };
+		AA8F554418D6045B0022ABB0 /* ModelSizes.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = ModelSizes.m; sourceTree = "<group>"; };
+		AA90B1AE19C2520900793AF7 /* level_star_deactivated.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = level_star_deactivated.png; sourceTree = "<group>"; };
+		AA90F28918D25E1E00444F06 /* level_star.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = level_star.png; sourceTree = "<group>"; };
+		AA910A3E19C3962A0021B349 /* combo.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = combo.png; sourceTree = "<group>"; };
+		AA916785195FA6A60043BE51 /* star_spritemap.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = star_spritemap.png; sourceTree = "<group>"; };
+		AA91891E1802EE6300575DDC /* SpriteEntity.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = SpriteEntity.h; sourceTree = "<group>"; };
+		AA91891F1802EE6300575DDC /* SpriteEntity.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = SpriteEntity.m; sourceTree = "<group>"; };
+		AA91ED1619CB53D400C20120 /* colStarInside.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = colStarInside.png; sourceTree = "<group>"; };
+		AA91ED1719CB53D400C20120 /* colStarOutside.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = colStarOutside.png; sourceTree = "<group>"; };
+		AA9233B319A68EA300C004D3 /* blackHoleSprites.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = blackHoleSprites.png; sourceTree = "<group>"; };
+		AA924BB819B3EC1A00A18CE5 /* main_menu.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = main_menu.png; sourceTree = "<group>"; };
+		AA924BBA19B4034600A18CE5 /* StaticDrawView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = StaticDrawView.h; sourceTree = "<group>"; };
+		AA924BBB19B4034600A18CE5 /* StaticDrawView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = StaticDrawView.m; sourceTree = "<group>"; };
+		AA92E6C819C28B0F00BAFD04 /* Default-568h@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Default-568h@2x.png"; sourceTree = "<group>"; };
+		AA92E6CC19C28F6A00BAFD04 /* Default.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Default.png; sourceTree = "<group>"; };
+		AA93631A17DF5C6A006CE5A2 /* Blackhole.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Blackhole.h; sourceTree = "<group>"; };
+		AA93631B17DF5C6A006CE5A2 /* Blackhole.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Blackhole.m; sourceTree = "<group>"; };
+		AA937CE81954FEF200767C65 /* icon58.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon58.png; sourceTree = "<group>"; };
+		AA937CE91954FEF200767C65 /* icon80.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon80.png; sourceTree = "<group>"; };
+		AA937CEA1954FEF200767C65 /* icon120.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon120.png; sourceTree = "<group>"; };
+		AA93897919ACF53000B959BE /* GameOfLife.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = GameOfLife.h; sourceTree = "<group>"; };
+		AA93897A19ACF53000B959BE /* GameOfLife.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = GameOfLife.m; sourceTree = "<group>"; };
+		AA93898019AD46F800B959BE /* DynamicDrawView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DynamicDrawView.h; sourceTree = "<group>"; };
+		AA93898119AD46F800B959BE /* DynamicDrawView.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = DynamicDrawView.m; sourceTree = "<group>"; };
+		AA95CA3719A372660020EDBC /* pencilTexture.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = pencilTexture.png; sourceTree = "<group>"; };
+		AA95E93E17E8792F00FF7300 /* sparkle.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = sparkle.png; sourceTree = "<group>"; };
+		AA9AA2231996545D00249746 /* levelSimple.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = levelSimple.png; sourceTree = "<group>"; };
+		AA9AA2261996546B00249746 /* colMultiball.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = colMultiball.png; sourceTree = "<group>"; };
+		AADADF5716A46B850002F822 /* Cannon.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Cannon.h; sourceTree = "<group>"; };
+		AADADF5816A46B850002F822 /* Cannon.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Cannon.m; sourceTree = "<group>"; };
+		AADADF5C16A46F1C0002F822 /* Collectable.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = Collectable.h; sourceTree = "<group>"; };
+		AADADF5D16A46F1C0002F822 /* Collectable.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = Collectable.m; sourceTree = "<group>"; };
+		AAE0C60216AAC70D00F72A3F /* icon_star.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = icon_star.png; sourceTree = "<group>"; };
+		AAE481AD17F5C9C6001197E2 /* particle_star.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = particle_star.png; sourceTree = "<group>"; };
+		AAE5220A17F65B120063553B /* TutorialViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TutorialViewController.h; sourceTree = "<group>"; };
+		AAE5220B17F65B120063553B /* TutorialViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = TutorialViewController.m; sourceTree = "<group>"; };
+		AAE5220D17F6646D0063553B /* tutorial-level-1.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "tutorial-level-1.jpg"; sourceTree = "<group>"; };
+		AAECA5FB17F4F5C80041507E /* AIControllerViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = AIControllerViewController.h; sourceTree = "<group>"; };
+		AAECA5FC17F4F5C80041507E /* AIControllerViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = AIControllerViewController.m; sourceTree = "<group>"; };
+		AAEFD3AB19966B2900485D0C /* ball.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = ball.png; sourceTree = "<group>"; };
+		AAEFD3AC19966B2900485D0C /* blackhole.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = blackhole.png; sourceTree = "<group>"; };
+		AAEFD3B219966BED00485D0C /* colLife.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = colLife.png; sourceTree = "<group>"; };
+		F713177F16AD75180091A2FA /* OptionsViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = OptionsViewController.h; sourceTree = "<group>"; };
+		F713178016AD75180091A2FA /* OptionsViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = OptionsViewController.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		122CD037169F01C9009B8DB6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA91E7CF180C3AD3001A16F6 /* QuartzCore.framework in Frameworks */,
+				AA91E7D0180C3B5C001A16F6 /* CoreGraphics.framework in Frameworks */,
+				122CD03F169F01C9009B8DB6 /* UIKit.framework in Frameworks */,
+				1258291A18269374009CD3BB /* AudioToolbox.framework in Frameworks */,
+				1258290F18269185009CD3BB /* OpenAL.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1222494816AADBFF0097DBFD /* Game View */ = {
+			isa = PBXGroup;
+			children = (
+				AA8A28A21979AB22004752EF /* View */,
+				1242E145169F07BD00F8D7D1 /* Game Model */,
+			);
+			name = "Game View";
+			sourceTree = "<group>";
+		};
+		122CD02F169F01C9009B8DB6 = {
+			isa = PBXGroup;
+			children = (
+				122CD044169F01C9009B8DB6 /* Ontropy */,
+				122CD03D169F01C9009B8DB6 /* Frameworks */,
+				122CD03B169F01C9009B8DB6 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		122CD03B169F01C9009B8DB6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				122CD03A169F01C9009B8DB6 /* Ontropy.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		122CD03D169F01C9009B8DB6 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1258291918269374009CD3BB /* AudioToolbox.framework */,
+				1258290E18269185009CD3BB /* OpenAL.framework */,
+				1222495B16AADCE20097DBFD /* QuartzCore.framework */,
+				122CD03E169F01C9009B8DB6 /* UIKit.framework */,
+				122CD042169F01C9009B8DB6 /* CoreGraphics.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		122CD044169F01C9009B8DB6 /* Ontropy */ = {
+			isa = PBXGroup;
+			children = (
+				1222494816AADBFF0097DBFD /* Game View */,
+				AA1C6746169F7BA500AB3D75 /* ViewController */,
+				122CD056169F01C9009B8DB6 /* MainStoryboard.storyboard */,
+				122CD045169F01C9009B8DB6 /* Supporting Files */,
+			);
+			name = Ontropy;
+			path = AntiPong;
+			sourceTree = "<group>";
+		};
+		122CD045169F01C9009B8DB6 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				AA889CCF19959C2800C0AE37 /* Ontropy Theme */,
+				124841981826996B00E5B625 /* Sound */,
+				1242E146169F07D800F8D7D1 /* OLD IMAGES (NEED DESIGN) */,
+				122CD046169F01C9009B8DB6 /* Info.plist */,
+				122CD047169F01C9009B8DB6 /* InfoPlist.strings */,
+				122CD04C169F01C9009B8DB6 /* AntiPong-Prefix.pch */,
+				122CD04A169F01C9009B8DB6 /* main.m */,
+				122CD04D169F01C9009B8DB6 /* AppDelegate.h */,
+				122CD04E169F01C9009B8DB6 /* AppDelegate.m */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		1242E145169F07BD00F8D7D1 /* Game Model */ = {
+			isa = PBXGroup;
+			children = (
+				AA8DB699181031C5005562B7 /* Levels.h */,
+				AA8DB69A181031C5005562B7 /* Levels.m */,
+				2FCB532B16B07BCC0038F747 /* Constants.h */,
+				2FCB532C16B07BCC0038F747 /* Constants.m */,
+				1242E147169F07E700F8D7D1 /* Game Objects */,
+				1242E13B169F072000F8D7D1 /* Model.h */,
+				1242E13C169F072000F8D7D1 /* Model.m */,
+				AA8F554318D6045B0022ABB0 /* ModelSizes.h */,
+				AA8F554418D6045B0022ABB0 /* ModelSizes.m */,
+			);
+			name = "Game Model";
+			sourceTree = "<group>";
+		};
+		1242E146169F07D800F8D7D1 /* OLD IMAGES (NEED DESIGN) */ = {
+			isa = PBXGroup;
+			children = (
+				AA89DA0E17F9BD0100F71D44 /* collectableStar.png */,
+				AAE481AC17F5C99D001197E2 /* Particle */,
+			);
+			name = "OLD IMAGES (NEED DESIGN)";
+			sourceTree = "<group>";
+		};
+		1242E147169F07E700F8D7D1 /* Game Objects */ = {
+			isa = PBXGroup;
+			children = (
+				AAEBD4F416A321370038AAC0 /* Physical */,
+			);
+			name = "Game Objects";
+			sourceTree = "<group>";
+		};
+		124841981826996B00E5B625 /* Sound */ = {
+			isa = PBXGroup;
+			children = (
+				F72AA1C416AD914D00C8795F /* Sound Files */,
+				12582910182691C6009CD3BB /* OpenALHelper.h */,
+				12582911182691C6009CD3BB /* OpenALHelper.m */,
+			);
+			name = Sound;
+			sourceTree = "<group>";
+		};
+		AA1C6746169F7BA500AB3D75 /* ViewController */ = {
+			isa = PBXGroup;
+			children = (
+				AA33749C17E265AF002A7FC6 /* Game */,
+				AA33749B17E265A9002A7FC6 /* Menu */,
+			);
+			name = ViewController;
+			sourceTree = "<group>";
+		};
+		AA33749B17E265A9002A7FC6 /* Menu */ = {
+			isa = PBXGroup;
+			children = (
+				2F84709516B5D00100790BA5 /* LevelMenuViewController.h */,
+				2F84709616B5D00200790BA5 /* LevelMenuViewController.m */,
+				2F5F4AB916B2B55F00A4B14B /* GameEndViewController.h */,
+				2F5F4ABA16B2B55F00A4B14B /* GameEndViewController.m */,
+				2F5B832916A86CD6001BD26E /* MenuViewController.h */,
+				2F5B832A16A86CD6001BD26E /* MenuViewController.m */,
+				F713177F16AD75180091A2FA /* OptionsViewController.h */,
+				F713178016AD75180091A2FA /* OptionsViewController.m */,
+			);
+			name = Menu;
+			sourceTree = "<group>";
+		};
+		AA33749C17E265AF002A7FC6 /* Game */ = {
+			isa = PBXGroup;
+			children = (
+				AACEAD9917F496E000AC241B /* Other */,
+				AA1C6743169F7B1F00AB3D75 /* GameFieldViewController.h */,
+				AA1C6744169F7B1F00AB3D75 /* GameFieldViewController.m */,
+				AA89D5DF17E4C2A30031AD80 /* GameLogic.h */,
+				AA89D5E017E4C2A30031AD80 /* GameLogic.m */,
+			);
+			name = Game;
+			sourceTree = "<group>";
+		};
+		AA889CCF19959C2800C0AE37 /* Ontropy Theme */ = {
+			isa = PBXGroup;
+			children = (
+				AA8D234319A10E3D0088F083 /* UserInterface */,
+				AA8D233419A0EC260088F083 /* Textures */,
+				AAEFD3AF19966B2D00485D0C /* GameObjects */,
+				AA9AA2321996548900249746 /* Particles */,
+				AA9AA2221996543A00249746 /* Background */,
+				AA889CD419959C6500C0AE37 /* Collectables */,
+			);
+			name = "Ontropy Theme";
+			sourceTree = "<group>";
+		};
+		AA889CD419959C6500C0AE37 /* Collectables */ = {
+			isa = PBXGroup;
+			children = (
+				AA91ED1619CB53D400C20120 /* colStarInside.png */,
+				AA91ED1719CB53D400C20120 /* colStarOutside.png */,
+				AA8D233919A0F9F10088F083 /* colBiggerPaddle.png */,
+				AA8D233A19A0F9F10088F083 /* colSmallerPaddle.png */,
+				AA89CDBC19A7C7A70099F627 /* colBiggerBall.png */,
+				AA89CDBD19A7C7A70099F627 /* colSmallerBall.png */,
+				AA8D233719A0EC440088F083 /* colPortalPainter2.png */,
+				AAEFD3B219966BED00485D0C /* colLife.png */,
+				AA9AA2261996546B00249746 /* colMultiball.png */,
+			);
+			name = Collectables;
+			sourceTree = "<group>";
+		};
+		AA8A28A21979AB22004752EF /* View */ = {
+			isa = PBXGroup;
+			children = (
+				1222495D16AADDAE0097DBFD /* GameView.h */,
+				1222495E16AADDAE0097DBFD /* GameView.m */,
+				AA91891E1802EE6300575DDC /* SpriteEntity.h */,
+				AA91891F1802EE6300575DDC /* SpriteEntity.m */,
+				1222498316AC369E0097DBFD /* ParticleEmitter.h */,
+				1222498416AC369E0097DBFD /* ParticleEmitter.m */,
+				AA8838B01977FEA300B9EEB9 /* LevelPathView.h */,
+				AA8838B11977FEA300B9EEB9 /* LevelPathView.m */,
+				AA924BBA19B4034600A18CE5 /* StaticDrawView.h */,
+				AA924BBB19B4034600A18CE5 /* StaticDrawView.m */,
+				AA93898019AD46F800B959BE /* DynamicDrawView.h */,
+				AA93898119AD46F800B959BE /* DynamicDrawView.m */,
+				AA93897919ACF53000B959BE /* GameOfLife.h */,
+				AA93897A19ACF53000B959BE /* GameOfLife.m */,
+			);
+			name = View;
+			sourceTree = "<group>";
+		};
+		AA8D233419A0EC260088F083 /* Textures */ = {
+			isa = PBXGroup;
+			children = (
+				AA95CA3719A372660020EDBC /* pencilTexture.png */,
+				AA8D234D19A287BF0088F083 /* pencilTexture.jpg */,
+			);
+			name = Textures;
+			sourceTree = "<group>";
+		};
+		AA8D234319A10E3D0088F083 /* UserInterface */ = {
+			isa = PBXGroup;
+			children = (
+				AA910A3E19C3962A0021B349 /* combo.png */,
+				AA898D4619B7A0F800DD22FB /* logo.png */,
+				AA8D234819A114820088F083 /* UI Objects */,
+				AA8D234719A1146C0088F083 /* Menu BG */,
+				AAE5220F17F664790063553B /* Tutorials */,
+				AA90809A196083C8001AA65C /* Icons */,
+				AA8D234419A10F530088F083 /* Loading Screens */,
+			);
+			name = UserInterface;
+			sourceTree = "<group>";
+		};
+		AA8D234419A10F530088F083 /* Loading Screens */ = {
+			isa = PBXGroup;
+			children = (
+				AA92E6CC19C28F6A00BAFD04 /* Default.png */,
+				AA92E6C819C28B0F00BAFD04 /* Default-568h@2x.png */,
+				AA8D233F19A10E340088F083 /* Default@2x.png */,
+			);
+			name = "Loading Screens";
+			sourceTree = "<group>";
+		};
+		AA8D234719A1146C0088F083 /* Menu BG */ = {
+			isa = PBXGroup;
+			children = (
+				AA8D234519A1138C0088F083 /* menu_start.png */,
+			);
+			name = "Menu BG";
+			sourceTree = "<group>";
+		};
+		AA8D234819A114820088F083 /* UI Objects */ = {
+			isa = PBXGroup;
+			children = (
+				AA90F28918D25E1E00444F06 /* level_star.png */,
+				AA90B1AE19C2520900793AF7 /* level_star_deactivated.png */,
+				AAE0C60216AAC70D00F72A3F /* icon_star.png */,
+				AA916785195FA6A60043BE51 /* star_spritemap.png */,
+			);
+			name = "UI Objects";
+			sourceTree = "<group>";
+		};
+		AA90809A196083C8001AA65C /* Icons */ = {
+			isa = PBXGroup;
+			children = (
+				AA937CE81954FEF200767C65 /* icon58.png */,
+				AA937CE91954FEF200767C65 /* icon80.png */,
+				AA937CEA1954FEF200767C65 /* icon120.png */,
+			);
+			name = Icons;
+			sourceTree = "<group>";
+		};
+		AA9AA2221996543A00249746 /* Background */ = {
+			isa = PBXGroup;
+			children = (
+				AA924BB819B3EC1A00A18CE5 /* main_menu.png */,
+				AA9AA2231996545D00249746 /* levelSimple.png */,
+			);
+			name = Background;
+			sourceTree = "<group>";
+		};
+		AA9AA2321996548900249746 /* Particles */ = {
+			isa = PBXGroup;
+			children = (
+				AA8D234919A14D210088F083 /* particleBall.png */,
+			);
+			name = Particles;
+			path = particle;
+			sourceTree = "<group>";
+		};
+		AACEAD9817F47E7600AC241B /* Touchable */ = {
+			isa = PBXGroup;
+			children = (
+				AA8D081517E93B8C007D072D /* FallingStar.h */,
+				AA8D081617E93B8C007D072D /* FallingStar.m */,
+				1242E154169F088700F8D7D1 /* Paddle.h */,
+				1242E155169F088700F8D7D1 /* Paddle.m */,
+			);
+			name = Touchable;
+			sourceTree = "<group>";
+		};
+		AACEAD9917F496E000AC241B /* Other */ = {
+			isa = PBXGroup;
+			children = (
+				AAECA5FB17F4F5C80041507E /* AIControllerViewController.h */,
+				AAECA5FC17F4F5C80041507E /* AIControllerViewController.m */,
+				AAE5220A17F65B120063553B /* TutorialViewController.h */,
+				AAE5220B17F65B120063553B /* TutorialViewController.m */,
+			);
+			name = Other;
+			sourceTree = "<group>";
+		};
+		AAE481AC17F5C99D001197E2 /* Particle */ = {
+			isa = PBXGroup;
+			children = (
+				9C8E4D2B1876074E00D2FAE3 /* pixel.png */,
+				12B5785516B2F2700065360B /* star_particle.png */,
+				126D2FC817F706FE00E16DEA /* spark.png */,
+				AAE481AD17F5C9C6001197E2 /* particle_star.png */,
+				12B26FA716ADED4900E10E96 /* particle.png */,
+				AA95E93E17E8792F00FF7300 /* sparkle.png */,
+			);
+			name = Particle;
+			sourceTree = "<group>";
+		};
+		AAE5220F17F664790063553B /* Tutorials */ = {
+			isa = PBXGroup;
+			children = (
+				AAE5220D17F6646D0063553B /* tutorial-level-1.jpg */,
+			);
+			name = Tutorials;
+			sourceTree = "<group>";
+		};
+		AAEBD4F416A321370038AAC0 /* Physical */ = {
+			isa = PBXGroup;
+			children = (
+				AAEBD4F516A321BC0038AAC0 /* Spawnable */,
+				AACEAD9817F47E7600AC241B /* Touchable */,
+				1242E13F169F075500F8D7D1 /* PhysicalObject.h */,
+				1242E140169F075500F8D7D1 /* PhysicalObject.m */,
+				1242E151169F087C00F8D7D1 /* Ball.h */,
+				1242E152169F087C00F8D7D1 /* Ball.m */,
+			);
+			name = Physical;
+			sourceTree = "<group>";
+		};
+		AAEBD4F516A321BC0038AAC0 /* Spawnable */ = {
+			isa = PBXGroup;
+			children = (
+				1242E142169F07A000F8D7D1 /* Spawnables.h */,
+				1242E143169F07A000F8D7D1 /* Spawnables.m */,
+				1242E14E169F083E00F8D7D1 /* Obstacle.h */,
+				1242E14F169F083E00F8D7D1 /* Obstacle.m */,
+				1242E148169F080900F8D7D1 /* GravityField.h */,
+				1242E149169F080900F8D7D1 /* GravityField.m */,
+				1242E14B169F081C00F8D7D1 /* Portal.h */,
+				1242E14C169F081C00F8D7D1 /* Portal.m */,
+				AA93631A17DF5C6A006CE5A2 /* Blackhole.h */,
+				AA93631B17DF5C6A006CE5A2 /* Blackhole.m */,
+				AADADF5716A46B850002F822 /* Cannon.h */,
+				AADADF5816A46B850002F822 /* Cannon.m */,
+				AADADF5C16A46F1C0002F822 /* Collectable.h */,
+				AADADF5D16A46F1C0002F822 /* Collectable.m */,
+			);
+			name = Spawnable;
+			sourceTree = "<group>";
+		};
+		AAEFD3AF19966B2D00485D0C /* GameObjects */ = {
+			isa = PBXGroup;
+			children = (
+				AA22961219B658A000DA8F5F /* portalSprite.png */,
+				AA9233B319A68EA300C004D3 /* blackHoleSprites.png */,
+				AA8D233D19A0FC230088F083 /* colRing.png */,
+				AA8A1FA8199684FD00A5043D /* obstacles.png */,
+				AAEFD3AB19966B2900485D0C /* ball.png */,
+				AAEFD3AC19966B2900485D0C /* blackhole.png */,
+				AA8D234B19A286A70088F083 /* ballCanon2.png */,
+			);
+			name = GameObjects;
+			sourceTree = "<group>";
+		};
+		F72AA1C416AD914D00C8795F /* Sound Files */ = {
+			isa = PBXGroup;
+			children = (
+				12431B491826B6E700D6C815 /* ballCannonSound.caf */,
+				12431B321826A18E00D6C815 /* paddleHit.caf */,
+				12582917182692FA009CD3BB /* menuSelect.caf */,
+				12582918182692FA009CD3BB /* menuBackground.caf */,
+			);
+			name = "Sound Files";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		122CD039169F01C9009B8DB6 /* AntiPong */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 122CD05E169F01C9009B8DB6 /* Build configuration list for PBXNativeTarget "AntiPong" */;
+			buildPhases = (
+				122CD036169F01C9009B8DB6 /* Sources */,
+				122CD037169F01C9009B8DB6 /* Frameworks */,
+				122CD038169F01C9009B8DB6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AntiPong;
+			productName = AntiPong;
+			productReference = 122CD03A169F01C9009B8DB6 /* Ontropy.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		122CD031169F01C9009B8DB6 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0450;
+				ORGANIZATIONNAME = DevSpike;
+				TargetAttributes = {
+					122CD039169F01C9009B8DB6 = {
+						DevelopmentTeam = S9KQLZG73V;
+					};
+				};
+			};
+			buildConfigurationList = 122CD034169F01C9009B8DB6 /* Build configuration list for PBXProject "Ontropy" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+			);
+			mainGroup = 122CD02F169F01C9009B8DB6;
+			productRefGroup = 122CD03B169F01C9009B8DB6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				122CD039169F01C9009B8DB6 /* AntiPong */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		122CD038169F01C9009B8DB6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA937CEF1954FEF200767C65 /* icon120.png in Resources */,
+				AA95CA3819A372660020EDBC /* pencilTexture.png in Resources */,
+				AA924BB919B3EC1A00A18CE5 /* main_menu.png in Resources */,
+				12431B411826B51500D6C815 /* paddleHit.caf in Resources */,
+				12431B431826B51500D6C815 /* menuSelect.caf in Resources */,
+				12431B441826B51500D6C815 /* menuBackground.caf in Resources */,
+				AA8D234C19A286A70088F083 /* ballCanon2.png in Resources */,
+				AA8D234E19A287BF0088F083 /* pencilTexture.jpg in Resources */,
+				122CD049169F01C9009B8DB6 /* InfoPlist.strings in Resources */,
+				AA8D233E19A0FC240088F083 /* colRing.png in Resources */,
+				9C8E4D2C1876074E00D2FAE3 /* pixel.png in Resources */,
+				AA89CDBE19A7C7A70099F627 /* colBiggerBall.png in Resources */,
+				AA910A3F19C3962A0021B349 /* combo.png in Resources */,
+				AA8D234619A1138C0088F083 /* menu_start.png in Resources */,
+				122CD058169F01C9009B8DB6 /* MainStoryboard.storyboard in Resources */,
+				AA9AA2291996546B00249746 /* colMultiball.png in Resources */,
+				AA22961319B658A000DA8F5F /* portalSprite.png in Resources */,
+				AAE481AE17F5C9C6001197E2 /* particle_star.png in Resources */,
+				AA937CEE1954FEF200767C65 /* icon80.png in Resources */,
+				AA90B1AF19C2520900793AF7 /* level_star_deactivated.png in Resources */,
+				AAE0C60316AAC70D00F72A3F /* icon_star.png in Resources */,
+				AA916786195FA6A60043BE51 /* star_spritemap.png in Resources */,
+				AA9233B419A68EA300C004D3 /* blackHoleSprites.png in Resources */,
+				AA8D233C19A0F9F10088F083 /* colSmallerPaddle.png in Resources */,
+				12B26FA816ADED4900E10E96 /* particle.png in Resources */,
+				AA898D4719B7A0F800DD22FB /* logo.png in Resources */,
+				AA8A1FA9199684FD00A5043D /* obstacles.png in Resources */,
+				AA92E6C919C28B0F00BAFD04 /* Default-568h@2x.png in Resources */,
+				126D2FCA17F706FE00E16DEA /* spark.png in Resources */,
+				AA89DA0F17F9BD0100F71D44 /* collectableStar.png in Resources */,
+				AAEFD3AE19966B2900485D0C /* blackhole.png in Resources */,
+				12B5785616B2F2700065360B /* star_particle.png in Resources */,
+				AA937CED1954FEF200767C65 /* icon58.png in Resources */,
+				AA92E6CD19C28F6A00BAFD04 /* Default.png in Resources */,
+				AA8D234A19A14D210088F083 /* particleBall.png in Resources */,
+				AAE5220E17F6646D0063553B /* tutorial-level-1.jpg in Resources */,
+				AA89CDBF19A7C7A70099F627 /* colSmallerBall.png in Resources */,
+				AA9AA2241996545D00249746 /* levelSimple.png in Resources */,
+				AA8D233B19A0F9F10088F083 /* colBiggerPaddle.png in Resources */,
+				AAEFD3AD19966B2900485D0C /* ball.png in Resources */,
+				AA91ED1919CB53D400C20120 /* colStarOutside.png in Resources */,
+				AA8D233819A0EC440088F083 /* colPortalPainter2.png in Resources */,
+				AA90F28A18D25E1E00444F06 /* level_star.png in Resources */,
+				AAEFD3B619966BED00485D0C /* colLife.png in Resources */,
+				12431B4A1826B6E700D6C815 /* ballCannonSound.caf in Resources */,
+				AA8D234119A10E340088F083 /* Default@2x.png in Resources */,
+				AA91ED1819CB53D400C20120 /* colStarInside.png in Resources */,
+				AA95E93F17E8792F00FF7300 /* sparkle.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		122CD036169F01C9009B8DB6 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA8F554518D6045B0022ABB0 /* ModelSizes.m in Sources */,
+				122CD04B169F01C9009B8DB6 /* main.m in Sources */,
+				122CD04F169F01C9009B8DB6 /* AppDelegate.m in Sources */,
+				1242E13D169F072000F8D7D1 /* Model.m in Sources */,
+				AA9189201802EE6300575DDC /* SpriteEntity.m in Sources */,
+				1242E141169F075500F8D7D1 /* PhysicalObject.m in Sources */,
+				1242E144169F07A000F8D7D1 /* Spawnables.m in Sources */,
+				1242E14A169F080900F8D7D1 /* GravityField.m in Sources */,
+				AA93898219AD46F800B959BE /* DynamicDrawView.m in Sources */,
+				1242E14D169F081C00F8D7D1 /* Portal.m in Sources */,
+				12582912182691C6009CD3BB /* OpenALHelper.m in Sources */,
+				1242E150169F083E00F8D7D1 /* Obstacle.m in Sources */,
+				AA8838B21977FEA300B9EEB9 /* LevelPathView.m in Sources */,
+				1242E153169F087C00F8D7D1 /* Ball.m in Sources */,
+				1242E156169F088700F8D7D1 /* Paddle.m in Sources */,
+				AA1C6745169F7B1F00AB3D75 /* GameFieldViewController.m in Sources */,
+				AA93897B19ACF53000B959BE /* GameOfLife.m in Sources */,
+				AADADF5916A46B850002F822 /* Cannon.m in Sources */,
+				AADADF5E16A46F1C0002F822 /* Collectable.m in Sources */,
+				2F5B832B16A86CD6001BD26E /* MenuViewController.m in Sources */,
+				AA924BBC19B4034600A18CE5 /* StaticDrawView.m in Sources */,
+				1222495F16AADDAE0097DBFD /* GameView.m in Sources */,
+				1222498516AC369E0097DBFD /* ParticleEmitter.m in Sources */,
+				F713178116AD75190091A2FA /* OptionsViewController.m in Sources */,
+				2FCB532D16B07BCC0038F747 /* Constants.m in Sources */,
+				2F5F4ABB16B2B55F00A4B14B /* GameEndViewController.m in Sources */,
+				AAE5220C17F65B120063553B /* TutorialViewController.m in Sources */,
+				AA8DB69B181031C5005562B7 /* Levels.m in Sources */,
+				2F84709716B5D00200790BA5 /* LevelMenuViewController.m in Sources */,
+				AAECA5FD17F4F5C80041507E /* AIControllerViewController.m in Sources */,
+				AA93631C17DF5C6A006CE5A2 /* Blackhole.m in Sources */,
+				AA89D5E117E4C2A30031AD80 /* GameLogic.m in Sources */,
+				AA8D081717E93B8C007D072D /* FallingStar.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		122CD047169F01C9009B8DB6 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				122CD048169F01C9009B8DB6 /* en */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		122CD056169F01C9009B8DB6 /* MainStoryboard.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				122CD057169F01C9009B8DB6 /* en */,
+			);
+			name = MainStoryboard.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		122CD05C169F01C9009B8DB6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				"ADDITIONAL_SDKS[arch=*]" = "";
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer: Hans Prummer (YFVYQ626N9)";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer: Hans Prummer (YFVYQ626N9)";
+				COPY_PHASE_STRIP = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				ONLY_ACTIVE_ARCH = YES;
+				PROVISIONING_PROFILE = "";
+				"PROVISIONING_PROFILE[sdk=iphoneos*]" = "";
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		122CD05D169F01C9009B8DB6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Developer: Hans Prummer (YFVYQ626N9)";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer: Hans Prummer (YFVYQ626N9)";
+				COPY_PHASE_STRIP = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 6.1;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CFLAGS = "-DNS_BLOCK_ASSERTIONS=1";
+				PROVISIONING_PROFILE = "";
+				"PROVISIONING_PROFILE[sdk=iphoneos*]" = "";
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		122CD05F169F01C9009B8DB6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"$(SRCROOT)\"",
+				);
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "AntiPong/AntiPong-Prefix.pch";
+				INFOPLIST_FILE = "$(SRCROOT)/AntiPong/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
+				OTHER_LDFLAGS = "";
+				PRODUCT_NAME = Ontropy;
+				PROVISIONING_PROFILE = "";
+				TARGETED_DEVICE_FAMILY = 1;
+				WRAPPER_EXTENSION = app;
+			};
+			name = Debug;
+		};
+		122CD060169F01C9009B8DB6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"\"$(SRCROOT)\"",
+				);
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "AntiPong/AntiPong-Prefix.pch";
+				INFOPLIST_FILE = "$(SRCROOT)/AntiPong/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
+				OTHER_LDFLAGS = "";
+				PRODUCT_NAME = Ontropy;
+				PROVISIONING_PROFILE = "";
+				TARGETED_DEVICE_FAMILY = 1;
+				WRAPPER_EXTENSION = app;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		122CD034169F01C9009B8DB6 /* Build configuration list for PBXProject "Ontropy" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				122CD05C169F01C9009B8DB6 /* Debug */,
+				122CD05D169F01C9009B8DB6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		122CD05E169F01C9009B8DB6 /* Build configuration list for PBXNativeTarget "AntiPong" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				122CD05F169F01C9009B8DB6 /* Debug */,
+				122CD060169F01C9009B8DB6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 122CD031169F01C9009B8DB6 /* Project object */;
+}
